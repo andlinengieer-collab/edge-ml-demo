@@ -1,0 +1,11 @@
+build/
+*.tflite
+*.jpg
+*.jpeg
+*.png
+tensorflow/
+__pycache__/
+*.o
+*.a
+.vscode/
+.idea/
